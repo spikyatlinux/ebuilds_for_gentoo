@@ -19,6 +19,7 @@ FONTS=(
 	3270
 	AdwaitaMono
 	Agave
+	AnnotationMono
 	AnonymousPro
 	Arimo
 	AtkinsonHyperlegibleMono
@@ -43,6 +44,7 @@ FONTS=(
 	GeistMono
 	Go-Mono
 	Gohu
+	GoogleSansCode
 	Hack
 	Hasklig
 	HeavyData

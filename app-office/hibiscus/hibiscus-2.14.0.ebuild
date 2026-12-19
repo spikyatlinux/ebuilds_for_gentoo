@@ -5,7 +5,7 @@ EAPI=8
 
 inherit flag-o-matic toolchain-funcs
 
-MY_PV="2.12.4"
+MY_PV="2.14.0"
 
 DESCRIPTION="Official prebuilt nightly HBCI Plugin for Jameica"
 HOMEPAGE="https://jameica.org/products/hibiscus"
